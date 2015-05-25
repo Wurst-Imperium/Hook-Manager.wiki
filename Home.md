@@ -1,3 +1,2 @@
-[[https://cloud.githubusercontent.com/assets/10100202/7714335/117131c0-fe7e-11e4-83d7-e7c7f544330d.png]]
-<h1 align=center><b>Hook Manager</h1>
-Hook Manager is a tool for injecting hooks into Java bytecode.
+[[https://cloud.githubusercontent.com/assets/10100202/7784038/b58a8370-0157-11e5-8c7c-32fc09c8d181.png]]
+<h1>Welcome to the Wiki!</h1>
